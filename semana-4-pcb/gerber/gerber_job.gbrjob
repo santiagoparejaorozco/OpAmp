@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2026-08-26T23:42:19Z",
+        "GenerationSoftware": {
+            "Application": "Fusion Electronics",
+            "Vendor": "Autodesk",
+            "Version": "9.7.0"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.6608,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "electro 3 pcb"
+        },
+        "Owner": "Santiago Pareja <santiagopareja@uninorte.edu.co>",
+        "Size": {
+            "X": 74.1226,
+            "Y": 63.8558
+        }
+    }
+}
